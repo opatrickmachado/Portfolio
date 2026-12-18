@@ -1,387 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="https://unpkg.com/scrollreveal"></script>
-  <title>Portfólio | Patrick Machado</title>
-  <link rel="icon" type="image/x-icon" href="/assets/img/logo.png" />
-  <!-- Navegação e início -->
-  <link rel="stylesheet" href="/assets/css/navegacao-inicio.css" />
-  <!-- Sobre mim -->
-  <link rel="stylesheet" href="/assets/css/sobre-mim.css" />
-  <!-- Projetos -->
-  <link rel="stylesheet" href="/assets/css/projetos.css" />
-  <!-- Habilidades -->
-  <link rel="stylesheet" href="/assets/css/habilidades.css" />
-  <!-- footer -->
-  <link rel="stylesheet" href="/assets/css/footer.css" />
-  <style>
-    /* CSS Personalizado */
-    .clever-chatbot {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      z-index: 9999;
-    }
-
-    .btn-whatsapp {
-      position: fixed;
-      left: 90px;
-      bottom: 20px;
-      transform: translate(-50%, -50%);
-      background-color: rgb(37, 211, 102);
-      width: 60px;
-      height: 60px;
-      text-align: center;
-      line-height: 58px;
-      font-size: 1.8em;
-      color: #ffffff;
-      font-weight: 100;
-      border-radius: 50%;
-      z-index: 9999;
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Patrick Machado — Desenvolvedor Web Full-Stack especializado em Laravel, PHP, Vue.js e MySQL.">
+<meta name="theme-color" content="#101827">
+<title>Patrick Machado | Desenvolvedor Full-Stack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-
-<body onload="typeWriter(fName);">
-  <div>
-    <!-- menu -->
-    <input id="close-menu" class="close-menu" type="checkbox" aria-label="close-menu" role="button" />
-    <label class="close-menu-label" for="close-menu" title="close menu"></label>
-    <div class="barra">
-      <div class="menu-centro">
-        <div class="barra-conteiner centralizador">
-          <div class="logo esquerda">
-            <a href="index.html"><img src="/assets/img/logo.png" alt="logo" /></a>
-          </div>
-          <nav class="direita">
-            <ul onclick="getElementById('close-menu').checked=false;">
-              <li><a href="#inicio">Início</a></li>
-              <li><a href="#sobre-mim">Sobre mim</a></li>
-              <li><a href="#projetos">Projetos</a></li>
-              <li><a href="#habilidades">Habilidades</a></li>
-              <li><a href="#jogos">Meus Jogos</a></li>
-              <li><a href="#typeform">Perguntas?</a></li>
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </div>
-    <!-- menu -->
-
-    <!-- primeira tela -->
-    <section id="inicio">
-      <div class="altura-ajuste">
-        <div class="inicio centralizador">
-          <div class="ajustador organizador">
-            <div class="apresentacao">
-              <p class="descricao">
-                Olá, eu sou <br />
-                <span style="display: inline" class="meu-nome">Patrick Machado.</span>
-                <br />
-                <!-- Desenvolvedor Full Stack -->
-                Full Stack Developer
-              </p>
-              <br />
-              <nav class="redes">
-                <ul>
-                  <li>
-                    <a href="https://www.linkedin.com/in/patrickmachadodepaula/" target="_blank">
-                      <img src="assets/img/linkedin.png" alt="Linkedin">
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://github.com/opatrickmachado" target="_blank">
-                      <img src="assets/img/github.png" alt="Github">
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://drive.google.com/file/d/1iqTuvXyZr0v6SfSaA0sU3EhWoVq7hLZR/view?usp=sharing"
-                      target="_blank">
-                      <img src="assets/img/cv.png" alt="Currículo">
-                    </a>
-                  </li>
-                </ul>
-              </nav>
-            </div>
-            <div class="desenho">
-              <img class="desenho2" src="/assets/img/eu.png" alt="Eu-em-desenho" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-<!-- primeira tela -->
-
-<!-- Typeform -->
-<section id="typeform" style="background-color: #858585; padding: 50px 0; text-align: center;">
-  <h2 style="font-size: 36px; margin-bottom: 20px;">Como encontrou meu portfólio?</h2>
-  <div data-tf-widget="XyLW9iWX" data-tf-opacity="100" data-tf-iframe-props="title=Como encontrou meu portfólio?" data-tf-transitive-search-params data-tf-medium="snippet" style="width:100%;height:500px;"></div>
-  <script src="//embed.typeform.com/next/embed.js"></script>
+<body>
+<header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">PM</span><span>patrick<span class="muted">.dev</span></span></a>
+<button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#sobre">Sobre</a><a href="#stack">Stack</a><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato" class="nav-cta">Vamos conversar ↗</a></nav></header>
+<main>
+<section class="hero section" id="inicio"><div class="hero-copy"><p class="eyebrow"><span class="pulse"></span> DISPONÍVEL PARA OPORTUNIDADES</p>
+<p class="intro">Olá, eu sou Patrick Machado.</p><h1>Transformo ideias em <span class="gradient">soluções web</span> funcionais.</h1>
+<p class="lead">Desenvolvedor Web Full-Stack com foco em <b>Laravel, PHP, Vue.js e MySQL</b>. Construo, mantenho e evoluo aplicações pensando em qualidade, desempenho e experiência de uso.</p>
+<div class="actions"><a class="btn primary" href="#projetos">Ver projetos <span>↗</span></a><a class="btn secondary" href="Curriculo_Patrick_Machado_Atualizado.pdf" download>Baixar currículo ↓</a></div>
+<div class="hero-meta"><span>📍 Jacareí, SP · Brasil</span><span>✦ Remoto / Híbrido</span></div></div>
+<div class="hero-visual"><div class="orb orb-a"></div><div class="code-card"><div class="code-head"><div class="dots"><i></i><i></i><i></i></div><span>developer.profile</span><span>•••</span></div><div class="code-body"><p><span class="code-purple">const</span> developer = {</p><p class="indent">name: <span class="code-green">"Patrick Machado"</span>,</p><p class="indent">role: <span class="code-green">"Full-Stack Developer"</span>,</p><p class="indent">stack: [</p><p class="indent2"><span class="code-blue">"Laravel"</span>, <span class="code-blue">"PHP"</span>,</p><p class="indent2"><span class="code-blue">"Vue.js"</span>, <span class="code-blue">"MySQL"</span></p><p class="indent">],</p><p class="indent">building: <span class="code-green">"great web experiences"</span></p><p>};</p><div class="terminal"><span>➜</span> ready_to_build<span class="cursor">_</span></div></div></div><div class="floating-tag tag-one">⌘ Clean code</div><div class="floating-tag tag-two">✦ Full-stack mindset</div></div>
 </section>
-
-<!-- Meu Sistema de Estoque -->
-<section id="sistema-estoque" style="background-color: #858585; padding: 50px 0; text-align: center;">
-  <h2 style="font-size: 36px; margin-bottom: 20px;">Conheça meu Sistema de Estoque Simples criado em HTML, CSS & JS!</h2>
-  <a href="https://meuestoquesimples.netlify.app/" target="_blank">
-    <iframe src="https://meuestoquesimples.netlify.app/" style="width:80%; height:600px; border: 5px solid #f8c471;"></iframe>
-    <p style="margin-top: 20px;">Clique aqui para acessar o sistema diretamente!</p>
-  </a>
-</section>
-
-<!-- Meus Jogos -->
-<section id="jogos" style="background-color: #858585; padding: 50px 0; text-align: center;">
-  <h2 style="font-size: 36px; margin-bottom: 20px;">Meus Joguinhos</h2>
-
-<!-- Meus Joguinhos -->
-<section id="jogo-quem-sou-eu" style="background-color: #858585; padding: 50px 0; text-align: center;">
-  <h2 style="font-size: 36px; margin-bottom: 20px;">Venha se divertir jogando os meus joguinhos criados em HTML , CSS & JS !</h2>
-  <a href="https://meusjoguinhos.netlify.app/" target="_blank">
-    <iframe src="https://meusjoguinhos.netlify.app/" style="width:80%; height:600px; border: 5px solid #f8c471;"></iframe>
-    <p style="margin-top: 20px;">Clique aqui para acessar os meus jogos !!</p>
-  </a>
-</section>
-
-<!-- Meu Cartão de Visitas -->
-<section id="cartao-visitas" style="padding: 50px 0; text-align: center;">
-  <h2 style="font-size: 36px; margin-bottom: 20px;">Meu Cartão de Visitas</h2>
-  <p>Explore minha essência e estabeleça uma conexão direta através do meu cartão de visitas inovador e interativo!</p>
-  <iframe class="meu-cartao" src="https://meucartaodevisitas.netlify.app/" width="100%" height="500px" frameborder="0"></iframe>
-</section>
-
-    <!-- sobre mim -->
-    <section id="sobre-mim">
-      <div class="centralizador">
-        <div class="ajustador-2">
-          <div class="avatar">
-            <img class="desenho-bg" src="/assets/img/avatar.png" alt="avatar" />
-            <div class="circulo-conteiner">
-              <img class="circulo css" src="/assets/img/css-circle.png" alt="css" />
-              <img class="circulo html" src="/assets/img/html-circle.png" alt="css" />
-              <img class="circulo js" src="/assets/img/js-circle.png" alt="js" />
-            </div>
-          </div>
-          <div class="sobre-mim">
-            <h2>Sobre mim</h2>
-            <br />
-            <p>
-              Sou um Desenvolvedor Web Freelancer altamente qualificado, especializado em projetos completos, desde a criação de websites responsivos até o desenvolvimento de aplicações web eficientes. Com sólidas habilidades em Laravel e Vue.js, tenho um histórico comprovado de entregas pontuais e dentro do orçamento, com uma taxa de satisfação do cliente de 100%. Mantenho-me constantemente atualizado e em busca de oportunidades de aprendizado para oferecer soluções inovadoras. Destaco-me por implementar estratégias de otimização de desempenho, resultando em tempos de carregamento reduzidos e uma experiência aprimorada para os usuários.
-            </p>
-            <br />
-            <p>
-              Hoje já entendo tecnologias como ReactJS, Bootstrap, Mysql, etc.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- sobre mim -->
-
-    <!-- Projetos -->
-    <section id="projetos">
-      <div class="centralizador projetos">
-        <h2 class="project">Projetos</h2>
-        <div class="projetos-itens">        
-
-        <div class="pro"><a href="https://lp-one-piece.netlify.app/">
-            <img src="assets/img/LPOnePiece.png" alt="Landing Page One Piece - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhopalavrascruzadas.netlify.app">
-            <img src="assets/img/JoguinhoPalavrasCruzadas.png" alt="Joguinho Palavras Cruzadas - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhocacapalavras.netlify.app">
-            <img src="assets/img/JoguinhoCaçaPalavras.png" alt="Joguinho Caça Palavras - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhoduckhunt.netlify.app">
-            <img src="assets/img/JoguinhoDuckHunt.png" alt="Joguinho Duck Hunt - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhogenius.netlify.app/">
-            <img src="assets/img/JoguinhoGenius.png" alt="Joguinho Genius - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhoflappybird.netlify.app">
-            <img src="assets/img/JoguinhoFlappyBird.png" alt="Joguinho Flappy Bird - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhosupermario.netlify.app">
-            <img src="assets/img/JoguinhoSuperMario.png" alt="Joguinho Super Mario - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhoquemsoueu.netlify.app">
-            <img src="assets/img/JoguinhoQuemSouEu.png" alt="Joguinho Quem Sou Eu - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://ojoguinhodaforca.netlify.app">
-            <img src="assets/img/JoguinhoDaForca.png" alt="Joguinho da Forca - HTML/CSS e JavaScript">
-          </a>
-        </div>
-          <div class="pro"><a href="https://joguinhodaveia.netlify.app">
-            <img src="assets/img/JoguinhoDaVeia.png" alt="Joguinho da Veia - HTML/CSS e JavaScript">
-          </a>
-        </div>
-        <div class="pro"><a href="https://joguinhodamemoriapokemon.vercel.app/">
-          <img src="assets/img/JoguinhoDaMemoria.png" alt="Joguinho da Memória - HTML/CSS e JavaScript">
-        </a>
-      </div>
-          <div class="pro"><a href="https://joguinhodacobrinha.vercel.app/">
-            <img src="assets/img/JoguinhoDaCobrinha.png" alt="Joguinho da Cobrinha - HTML/CSS e JavaScript">
-          </a>
-        </div>
-          <div class="pro escondido"><a href="https://joguinhodomario.vercel.app">
-            <img src="assets/img/JoguinhoDoMario.png" alt="Joguinho do Mario - HTML/CSS e JavaScript">
-          </a>
-        </div>
-                        <div class="pro escondido"><a href="https://meugeradordesenhas.vercel.app/">
-            <img src="assets/img/GeradorDeSenhas.png" alt="Gerador de Senha - HTML/CSS e JavaScript">
-          </a>
-        </div>
-          <div class="pro escondido"><a href="https://meupaintdev.vercel.app/">
-              <img src="assets/img/MeuPaintDev.png" alt="Meu Paint Dev">
-            </a>
-          </div>
-          <div class="pro escondido"><a href="https://mario-faq-collapse.vercel.app/">
-              <img src="assets/img/Mario.png" alt="Mario FAQ Collapse">
-            </a>
-          </div>
-            <div class="pro escondido"><a href="https://checklistdev.vercel.app/">
-            <img src="assets/img/Checklist.png" alt="Checklist">
-          </a>
-        </div>
-          <div class="pro escondido"><a href="https://curriculum-drab-alpha.vercel.app/">
-              <img src="assets/img/Curriculo.png" alt="Curriculo">
-            </a>
-          </div>
-          <div class="pro escondido"><a href="https://formulario-de-cadastro-sooty.vercel.app/">
-              <img src="assets/img/Formulario.png" alt="Formulário de Cadastro">
-            </a>
-          </div>
-          <div class="pro escondido"><a href="https://login-git-hub-five.vercel.app/">
-              <img src="assets/img/logingithub.png" alt="Login pelo Github">
-            </a>
-          </div>
-          <div class="pro escondido"><a href="https://new-login-ecru.vercel.app/">
-              <img src="assets/img/login dark-light mode.png" alt="Login Dark/Light Mode">
-            </a>
-          </div>                         
-
-          <div class="github-link">
-            <button>Ver mais</button>
-          </div>
-            
-            <style>
-              .video-wrapper {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                border: 2px solid #ccc;
-                border-radius: 10px;
-                overflow: hidden;
-              }
-            </style>
-            
-            
-            <a href="https://github.com/opatrickmachado" target="_blank"
-              style="border-radius: 10px; overflow: hidden; display: inline-block;">
-              <img src="assets/img/opatrickmachado.png" alt="Patrick Machado" style="border-radius: 10px;">
-              <br>Acesse meus Repositórios no Github
-            </a>
-
-          </div>
-        </div>
-    </section>
-    <!-- Projetos -->
-
-    <!-- Habilidades -->
-    <section id="habilidades">
-      <div class="centralizador">
-        <div class="habilidades-pd">
-          <h2 class="project">Habilidades</h2>
-          <div class="skills-descricao">
-            <div class="conteiner-skills">
-              <div class="skill-box skill1 html-skill">
-                <img class="icones-habilidades" src="/assets/img/html.svg" alt="html-icon" />
-              </div>
-              <div class="skill-box skill2 css-skill">
-                <img class="icones-habilidades" src="/assets/img/css.svg" alt="css-icon" />
-              </div>
-              <div class="skill-box skill3 js-skill">
-                <img class="icones-habilidades" src="/assets/img/js.svg" alt="js-icon" />
-              </div>
-              <div class="skill-box skill4">
-                <img class="icones-habilidades" src="/assets/img/php.svg" alt="php-icon" />
-              </div>
-              <div class="skill-box skill5">
-                <img class="icones-habilidades" src="/assets/img/java.svg" alt="java-icon" />
-              </div>
-              <div class="skill-box skill6">
-                <img class="icones-habilidades" src="/assets/img/sql.svg" alt="sql-icon" />
-              </div>
-              <div class="skill-box skill7">
-                <img class="icones-habilidades" src="/assets/img/git.svg" alt="git-icon" />
-              </div>
-              <div class="skill-box skill8">
-                <img class="icones-habilidades" src="/assets/img/github.svg" alt="github-icon" />
-              </div>
-            </div>
-            <div class="conteiner-descricao">
-              <p class="texto-descricao">
-                Passe o cursor do mouse por cima de alguma habilidade para mais informações..
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Habilidades -->
-
-    <!-- footer -->
-    <script src="https://clever-chat.ai/chatbot/1.0.0/index.js"></script>
-    <clever-chatbot version=1.0.0 chatbotId="578b8a5e6ea"></clever-chatbot>
-  <div class="btn-whatsapp">
-    <a href="http://wa.me/5511973248818" target="_blank">
-      <i class="fa fa-whatsapp"></i>
-    </a>
-  </div>
-    <footer class="footer">
-      <div class="footer-conteiner">
-        <div class="contato-creditos">
-          <!--Botão whatsapp-->
-          <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-          <a href="http://wa.me/5511973248818" target="_blank">
-            <div class="btn-whatsapp pulsaDelay"><i class="fa fa-whatsapp"></i></div>
-          </a><!--Botão whatsapp-->
-          <div align=center><a href='https://contador.s12.com.br'><img
-                src='https://contador.s12.com.br/img-Dbzd1a61A02C2wyw-9.gif' border='0'
-                alt='contador de acesso'><br />Muito Obrigado pela sua visita ao meu Portfólio</a>
-            <script type='text/javascript' src='https://contador.s12.com.br/ad.js?id=Dbzd1a61A02C2wyw'></script>
-          </div>
-        </div>
-        <div class="icons">
-          <div class="links links1">
-            <a href="https://github.com/opatrickmachado" target="_blank">
-              <img class="transparente" src="/assets/img/githubff.svg" alt="github-icon" />
-            </a>
-          </div>
-          <div class="links links2">
-            <a href="https://www.linkedin.com/in/patrickmachadodepaula/" target="_blank">
-              <img class="transparente" src="/assets/img/linkedinff.svg" alt="github-icon" />
-            </a>
-          </div>
-        </div>
-      </div>
-    </footer>
-    <!-- footer -->
-  </div>
-  <script src="./assets/js/scroll.js"></script>
-  <script src="./assets/js/maquina_escrever.js"></script>
-  <script src="./assets/js/habilidades.js"></script>
-</body>
-
-</html>
+<div class="ticker"><div> <span>PHP</span> ✳ <span>LARAVEL</span> ✳ <span>VUE.JS</span> ✳ <span>MYSQL</span> ✳ <span>JAVASCRIPT</span> ✳ <span>GIT</span> ✳ <span>PHP</span> ✳ <span>LARAVEL</span> ✳ <span>VUE.JS</span> ✳ <span>MYSQL</span> ✳ </div></div>
+<section class="section about" id="sobre"><div class="section-label">01 / SOBRE MIM</div><div><h2>Desenvolvimento com visão de <span class="gradient">produto.</span></h2><p class="body-copy">Minha experiência reúne desenvolvimento freelance e atuação em equipes de produto e tecnologia. Trabalho tanto na evolução de sistemas existentes quanto na criação de aplicações web, conectando back-end, interface e banco de dados.</p><p class="body-copy">Tenho vivência com manutenção de sistemas legados, resolução de problemas, suporte técnico e colaboração em fluxos ágeis. Gosto de entender o contexto do negócio para entregar soluções claras, úteis e sustentáveis.</p><div class="facts"><div><b>Full-Stack</b><small>Back-end + Front-end</small></div><div><b>Desde 2021</b><small>Experiência profissional em desenvolvimento web</small></div><div><b>Freelancer</b><small>Atuação atual · desde ago/2025</small></div></div></div></section>
+<section class="section stack" id="stack"><div class="section-label">02 / TECNOLOGIAS</div><div><h2>Ferramentas que uso para <span class="gradient">construir.</span></h2><div class="stack-grid">
+<div class="stack-card"><span class="stack-icon">PHP</span><h3>Back-end</h3><p>PHP · Laravel</p></div><div class="stack-card"><span class="stack-icon">V</span><h3>Front-end</h3><p>Vue.js · JavaScript · HTML5 · CSS3</p></div><div class="stack-card"><span class="stack-icon">DB</span><h3>Dados</h3><p>MySQL · PostgreSQL</p></div><div class="stack-card"><span class="stack-icon">⌘</span><h3>Fluxo de trabalho</h3><p>Git · GitHub · ClickUp · Métodos ágeis</p></div></div></div></section>
+<section class="section projects" id="projetos"><div class="section-label">03 / PROJETOS</div><div><h2>Projetos e experimentos <span class="gradient">em destaque.</span></h2><p class="body-copy">Uma seleção de projetos publicados no portfólio anterior. Os links levam às versões disponíveis; detalhes técnicos podem ser ampliados conforme cada repositório.</p><div class="project-grid">
+<article class="project-card"><div class="project-art art-stock"><span>01</span><div class="mini-window"><b>STOCK / CONTROL</b><div class="bars"><i></i><i></i><i></i></div><small>Inventory overview</small></div></div><div class="project-info"><div class="project-type">APLICAÇÃO WEB · FRONT-END</div><h3>Sistema de Estoque Simples</h3><p>Projeto de controle de estoque desenvolvido com HTML, CSS e JavaScript.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://meuestoquesimples.netlify.app/" target="_blank" rel="noreferrer">Acessar projeto ↗</a></div></article>
+<article class="project-card"><div class="project-art art-games"><span>02</span><div class="game-shapes">✳ ◈ ✦</div></div><div class="project-info"><div class="project-type">EXPERIMENTOS · FRONT-END</div><h3>Meus Joguinhos</h3><p>Pequenos jogos desenvolvidos para navegador com tecnologias web.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://meusjoguinhos.netlify.app/" target="_blank" rel="noreferrer">Explorar jogos ↗</a></div></article>
+<article class="project-card"><div class="project-art art-card"><span>03</span><div class="business-card"><b>PM.</b><small>LET'S CONNECT</small></div></div><div class="project-info"><div class="project-type">INTERFACE · EXPERIMENTO</div><h3>Cartão de Visitas Digital</h3><p>Cartão digital interativo para apresentar informações e facilitar conexões.</p><div class="tags"><span>Web</span><span>Interface</span><span>Interativo</span></div><a href="https://meucartaodevisitas.netlify.app/" target="_blank" rel="noreferrer">Visualizar ↗</a></div></article>
+</div><div class="github-callout"><div><b>Mais código, repositórios e experimentos.</b><p>Acompanhe meus projetos e evolução no GitHub.</p></div><a class="btn secondary" href="https://github.com/opatrickmachado" target="_blank" rel="noreferrer">Visitar GitHub ↗</a></div></div></section>
+<section class="section experience" id="experiencia"><div class="section-label">04 / TRAJETÓRIA</div><div><h2>Experiência que constrói <span class="gradient">repertório.</span></h2><div class="timeline">
+<div class="timeline-item current"><div class="timeline-date">AGO/2025 — ATUAL</div><div><h3>Desenvolvedor Web · Freelancer <span class="current-pill">Atual</span></h3><p>Desenvolvimento e manutenção de aplicações web com Laravel, PHP, Vue.js e MySQL. Atuação em demandas de back-end e front-end, evolução de funcionalidades e correções conforme as necessidades dos projetos.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">MAR/2025 — JUL/2025</div><div><h3>Desenvolvedor Júnior · LogSmart</h3><p>Manutenção e evolução de sistema legado de logística com Laravel 5.2 e PHP 7.2. Correção de bugs críticos, acompanhamento de demandas via ClickUp e consultas em PostgreSQL.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">SET/2022 — FEV/2025</div><div><h3>Desenvolvedor Web · Freelancer</h3><p>Criação de aplicações web responsivas com Laravel e Vue.js, gestão de projetos, otimização de desempenho, SEO técnico e versionamento com Git.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">AGO/2021 — AGO/2022</div><div><h3>Desenvolvedor Web Full-Stack · Pulses</h3><p>Desenvolvimento e manutenção de sistemas internos e externos, correções de bugs, suporte a usuários e participação na equipe de produto com metodologias ágeis.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">JAN/2019 — JUL/2021</div><div><h3>Auxiliar de Atendimento Técnico Jr · UMC</h3><p>Suporte técnico a usuários, manutenção de infraestrutura, priorização de chamados e documentação de soluções.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">OUT/2018 — DEZ/2018</div><div><h3>Estagiário de TI · UMC</h3><p>Manutenção de computadores e suporte a rede.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">JAN/2017 — JUL/2018</div><div><h3>Técnico de Informática · NRJ Informática</h3><p>Suporte a hardware, instalação de câmeras e liderança de equipe.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">2005 — 2016</div><div><h3>Técnico de Informática · Autônomo</h3><p>Reparos e assistência técnica a equipamentos de clientes diversos.</p></div></div>
+</div></div></section>
+<section class="section education"><div class="section-label">05 / FORMAÇÃO</div><div><h2>Aprendizado contínuo.</h2><div class="edu-grid"><div><small>2021</small><h3>MBA em Liderança e Gestão de Pessoas</h3><p>UMC</p></div><div><small>2019</small><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>UMC</p></div></div><h3 class="cert-title">Cursos e certificações</h3><p class="body-copy">PHP, JavaScript, Angular e ReactJS (Coodesh, 2023) · Liderança na gestão de equipes (Sebrae, 2022) · OKR: metodologia e prática (Pulses Academy, 2021) · Fundamentos da Gestão de TI (FGV Online, 2020) · Liderança e Inteligência Emocional (UMC, 2020).</p></div></section>
+<section class="contact section" id="contato"><div class="section-label">06 / CONTATO</div><div><p class="eyebrow">TEM UM PROJETO OU UMA OPORTUNIDADE?</p><h2>Vamos construir algo <span class="gradient">incrível.</span></h2><p class="body-copy">Estou aberto a conversar sobre oportunidades como Desenvolvedor Web / Full-Stack e projetos freelance.</p><a class="email-link" href="mailto:opatrickmachado@gmail.com">opatrickmachado@gmail.com ↗</a><div class="socials"><a href="https://www.linkedin.com/in/patrickmachadodepaula" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/opatrickmachado" target="_blank" rel="noreferrer">GitHub ↗</a><a href="Curriculo_Patrick_Machado_Atualizado.pdf" download>Currículo PDF ↓</a></div></div></section>
+</main><footer><a class="brand" href="#inicio"><span class="brand-mark">PM</span><span>patrick<span class="muted">.dev</span></span></a><small>© 2026 Patrick Machado. Desenvolvido com propósito.</small><a href="#inicio">Voltar ao topo ↑</a></footer>
+<script src="script.js"></script></body></html>

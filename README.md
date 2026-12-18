@@ -1,36 +1,18 @@
-# Portfólio de Patrick Machado 🚀
+# Portfólio — Patrick Machado
 
-Este repositório contém o código-fonte do portfólio pessoal de Patrick Machado, um desenvolvedor Full Stack.
+Site estático responsivo, sem dependências de build.
 
-https://bit.ly/portfoliopatrickmachado
+## Publicar no Netlify
+1. Extraia o ZIP.
+2. Acesse https://app.netlify.com/drop
+3. Arraste a pasta `patrick_portfolio` (ou seu conteúdo) para a área de deploy.
+4. O `index.html` está na raiz da pasta.
 
-## 📌 Seções
+O currículo PDF está na mesma pasta e o botão de download já aponta para ele.
 
--   **Início**: Apresentação pessoal e links para redes sociais.
--   **Sobre Mim**: Uma breve descrição sobre Patrick, suas habilidades e experiências.
--   **Projetos**: Uma vitrine dos projetos desenvolvidos por Patrick.
--   **Habilidades**: Ícones representando as tecnologias e ferramentas que Patrick domina.
--   **Jogos**: Jogos desenvolvidos por Patrick usando HTML, CSS e JS.
--   **Formulário**: Uma seção interativa onde os visitantes podem responder como encontraram o portfólio.
+## Personalização
+- `index.html`: conteúdo, links, experiência e projetos.
+- `styles.css`: identidade visual, responsividade e cores.
+- `script.js`: menu mobile.
 
-## 🛠 Tecnologias e Ferramentas
-
--   **HTML5**
--   **CSS3**
--   **JavaScript**
--   **ScrollReveal**: Para animações de rolagem.
--   **Typeform**: Para formulários interativos.
--   **Clever Chatbot**: Um chatbot integrado para interação.
-
-## 🖥 Visualização
-
-Para visualizar o portfólio, basta abrir o arquivo `index.html` em um navegador.
-
-## 🤝 Contribuições
-
-Contribuições são bem-vindas! Se você encontrar um bug ou desejar adicionar uma nova funcionalidade, sinta-se à vontade para criar um pull request.
-
-## 📞 Contato
-
--   **LinkedIn**: [Patrick Machado de Paula](https://www.linkedin.com/in/patrickmachadodepaula/)
--   **GitHub**: [@opatrickmachado](https://github.com/opatrickmachado)
+Antes de publicar, confira se os links de projetos ainda estão ativos e se deseja acrescentar projetos recentes com imagens, repositórios e descrições de resultados.
